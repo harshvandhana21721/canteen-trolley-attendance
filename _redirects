@@ -1,2 +1,6 @@
-/api/* https://REPLIT_API_URL/api/:splat 200
+# Tata Steel Canteen Trolley Attendance
+# After deploying API on Replit, replace REPLIT_APP_URL with your .replit.app URL
+/api/* https://REPLIT_APP_URL/api/:splat 200
+
+# SPA fallback
 /* /index.html 200
